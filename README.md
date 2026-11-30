@@ -1,5 +1,7 @@
 # Douyin IM `get_by_conversation` dump + decoder
 
+English | [简体中文](README.zh-CN.md)
+
 Tools to capture `POST https://imapi.douyin.com/v1/message/get_by_conversation` (web IM SDK, cmd 301)
 from your own logged-in session, and to decode the protobuf into JSON and a plain-text transcript.
 Python 3.7+ standard library only.
