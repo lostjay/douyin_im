@@ -1,0 +1,10 @@
+# Captured data: contains your IM token and private chat messages. Never commit.
+dumps.json
+*dumps*.json
+im_out/
+cookie.txt
+page.b64
+*.bin
+
+.DS_Store
+__pycache__/
